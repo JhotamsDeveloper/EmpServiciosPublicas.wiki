@@ -31,6 +31,9 @@ Para esta arquitectura podemos tomar los cinco pilares fundamentales de la arqui
 ## PRESENTATION
 > - Esta capa es el proyecto API
 
+## REFERENCIA DEL PROYECTO
+![image](https://user-images.githubusercontent.com/49702007/178121939-f6202a1b-2a5a-4da6-a605-1ad35c85e2f8.png)
+
 ## DISEÑOS DE PATRONES
 - CQRS (Command Query Resposability Segregation)
 - Mediator
