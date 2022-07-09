@@ -30,3 +30,13 @@ Para esta arquitectura podemos tomar los cinco pilares fundamentales de la arqui
 
 ## PRESENTATION
 > - Esta capa es el proyecto API
+
+## DISEÑOS DE PATRONES
+- CQRS (Command Query Resposability Segregation)
+- Mediator
+- Unit Of Work
+- Factory
+- Singleton
+- Chain Resposability
+- Strategy
+
