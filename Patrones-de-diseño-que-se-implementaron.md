@@ -1,1 +1,7 @@
-dfsf
+- CQRS (Command Query Resposability Segregation)
+- Mediator
+- Unit Of Work
+- Factory
+- Singleton
+- Chain Resposability
+- Strategy
