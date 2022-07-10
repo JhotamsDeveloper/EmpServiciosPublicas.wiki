@@ -16,7 +16,8 @@ Paquetes nuget que son requerido en esta capa.
 >
 >
 > - **Persistence**: Esta implementarás interfaces genéricas
->> - **IAsyncRepository**: Métodos genéricos para manipular la información de la base de datos
+>> - **IAsyncRepository**: Interfaz con firmas genéricas para manipular la información de la base de datos
+>> _ **IPostRepository**: Interfaz con firmas personalizada para los post
 >
 > En caso de que se requiera crear métodos personalizado al proyecto se crea de la siguiente manera
 >
