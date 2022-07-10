@@ -8,8 +8,8 @@ Paquetes nuget que son requerido en esta capa.
 - AutoMapper.Extensions.Microsoft.DependencyInjection
 - Microsoft.Extensions.Logging.Abstractions
 
+![image](https://user-images.githubusercontent.com/49702007/178135580-eedf29da-bf9c-497c-a3f3-bcdaa3373e21.png)
 
-![image](https://user-images.githubusercontent.com/49702007/178132647-d45ccaa4-ff10-49a0-a192-b11247be4da8.png)
 ## Contracts
 > En esta carpeta debe contener todos los contractos, es decir, todas aquellas interfaces que representen la abstración de la implementación de los casos de uso.
 > Dentro de contracts se crearán las siguientes carpetas
@@ -27,12 +27,24 @@ Paquetes nuget que son requerido en esta capa.
 > ![image](https://user-images.githubusercontent.com/49702007/178133821-ed37c777-2508-4618-8615-a5bb7ba354fc.png)
 >
 > ### Infrastructure
-> Esta implementará las interfaces de los servicios externos que tendra la API
+> Esta implementará las interfaces de los servicios externos que tendra la API como por ejemplo 
+>
+>`public interface IEmailService`
+
 ## Features
-> En esta carpeta se aplicará el patrón de diseño CQRS para manejar los casos de uso
+> En esta carpeta se aplicará el patrón de diseño CQRS para manejar los casos de uso, la infraestructura de esta carpeta es la siguiente.
+>> - Carpeta a la que se le va a realizar los casos de usos, esta carpeta contiene dos subcarpetas
+>>> - Commands: Implementaciones para escricturas de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
+>>> - Queries: Implementaciones para lectura de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
+>
+> ![image](https://user-images.githubusercontent.com/49702007/178135677-c4860a36-3884-4aa9-b6e7-8b6140a4afbe.png)
+
 
 ## Behaviours
 > En esta carpeta se aplicará todos los comportamientos de acuerdo a los casos de uso
 
 ## Models
 > Esta carpeta tendrá todos los modelos que se requeren para esta libreria
+
+## Mappings
+> Esta carpeta tendrá la configuración de la libreria de Automapper con las entidades que conecta con las bases de datos
