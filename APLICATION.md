@@ -14,10 +14,16 @@ Paquetes nuget que son requerido en esta capa.
 > En esta carpeta debe contener todos los contractos, es decir, todas aquellas interfaces que representen la abstración de la implementación de los casos de uso.
 > Dentro de contracts se crearán las siguientes carpetas
 >
-> ![image](https://user-images.githubusercontent.com/49702007/178133221-aef2d0a7-b8c8-41ab-bd89-6c781ff1de5a.png)
+>
 > - **Persistence**: Esta implementarás interfaces genéricas
 >> - **IAsyncRepository**: Métodos genéricos para manipular la información de la base de datos
->> 
+>
+> En caso de que se requiera crear métodos personalizado al proyecto se crea de la siguiente manera
+>
+> `public interface IPostRepository: IAsyncRepository<Post>`
+>
+> ![image](https://user-images.githubusercontent.com/49702007/178133821-ed37c777-2508-4618-8615-a5bb7ba354fc.png)
+
 ## Features
 > En esta carpeta se aplicará el patrón de diseño CQRS para manejar los casos de uso
 
