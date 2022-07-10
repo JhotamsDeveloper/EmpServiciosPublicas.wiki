@@ -15,7 +15,8 @@ Paquetes nuget que son requerido en esta capa.
 > Dentro de contracts se crearán las siguientes carpetas
 >
 >
-> - **Persistence**: Esta implementarás interfaces genéricas
+> ### Persistence
+> Esta implementarás las interfaces genéricas
 >> - **IAsyncRepository**: Interfaz con firmas genéricas para manipular la información de la base de datos
 >> - **IPostRepository**: Interfaz con firmas personalizada para los post
 >
@@ -24,9 +25,14 @@ Paquetes nuget que son requerido en esta capa.
 > `public interface IPostRepository: IAsyncRepository<Post>`
 >
 > ![image](https://user-images.githubusercontent.com/49702007/178133821-ed37c777-2508-4618-8615-a5bb7ba354fc.png)
-
+>
+> ### Infrastructure
+> Esta implementará las interfaces de los servicios externos que tendra la API
 ## Features
 > En esta carpeta se aplicará el patrón de diseño CQRS para manejar los casos de uso
 
 ## Behaviours
 > En esta carpeta se aplicará todos los comportamientos de acuerdo a los casos de uso
+
+## Models
+> Esta carpeta tendrá todos los modelos que se requeren para esta libreria
