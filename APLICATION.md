@@ -3,7 +3,10 @@ Esta capa sera la responsable de la definición e implementación de los casos d
 ![image](https://user-images.githubusercontent.com/49702007/178132647-d45ccaa4-ff10-49a0-a192-b11247be4da8.png)
 ## Contracts
 > En esta carpeta debe contener todos los contractos, es decir, todas aquellas interfaces que representen la abstración de la implementación de los casos de uso.
-
+> Dentro de contracts se crearán las siguientes carpetas
+> - **Persistence**: Esta implementarás interfaces genéricas
+>> - **IAsyncRepository**: Métodos genéricos para manipular la información de la base de datos
+>> 
 ## Features
 > En esta carpeta se aplicará el patrón de diseño CQRS para manejar los casos de uso
 
