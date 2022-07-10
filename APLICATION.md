@@ -1,0 +1,1 @@
+Esta capa sera la responsable de la definición e implementación de los casos de uso de negocio que incluye reglas y excepciones en la logica de los procedimientos
