@@ -43,7 +43,7 @@ Paquetes nuget que son requerido en esta capa.
 ## Behaviours
 > En esta carpeta se aplicará todos los comportamientos en tiempo pipeline (antes de llegar a la lógica) de acuerdo a los casos de uso, este tendrá dos archivos.
 > - **[UnhandledExceptionBehaviour](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/blob/master/EmpServiciosPublicas.Aplication/Behaviours/UnhandledExceptionBehaviour.cs)**: Es una configuración que sirve para cualquier proyecto, su función es obtener los posibles errores que se puedan generar en la lógica del producto.
-
+>
 > - **[ValidationBehaviour](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/blob/master/EmpServiciosPublicas.Aplication/Behaviours/ValidationBehaviour.cs)**: Es una configuración que sirve para cualquier proyecto, su función es obtener las validaciones que se rompieron en fluentValidation.
 >
 ## Exceptions
