@@ -8,7 +8,7 @@ Paquetes nuget que son requerido en esta capa.
 - AutoMapper.Extensions.Microsoft.DependencyInjection
 - Microsoft.Extensions.Logging.Abstractions
 
-![image](https://user-images.githubusercontent.com/49702007/178135580-eedf29da-bf9c-497c-a3f3-bcdaa3373e21.png)
+![image](https://user-images.githubusercontent.com/49702007/178180206-b0394db7-3ea8-47ad-885f-2159f4584f07.png)
 
 ## Contracts
 > En esta carpeta debe contener todos los contractos, es decir, todas aquellas interfaces que representen la abstración de la implementación de los casos de uso.
@@ -42,6 +42,9 @@ Paquetes nuget que son requerido en esta capa.
 
 ## Behaviours
 > En esta carpeta se aplicará todos los comportamientos de acuerdo a los casos de uso
+
+## Exceptions
+> Esta carpeta tendrá todas las excepciones de negocio que tendrá la librería aplication
 
 ## Models
 > Esta carpeta tendrá todos los modelos que se requeren para esta libreria
