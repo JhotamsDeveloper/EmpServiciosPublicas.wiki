@@ -36,8 +36,8 @@ Paquetes nuget que son requerido en esta capa.
 >> - Carpeta a la que se le va a realizar los casos de usos, esta carpeta contiene dos subcarpetas
 >>> - Commands: Implementaciones para escricturas de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
 >>> - Queries: Implementaciones para lectura de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
->
-> ![image](https://user-images.githubusercontent.com/49702007/178135677-c4860a36-3884-4aa9-b6e7-8b6140a4afbe.png)
+>>
+> ![image](https://user-images.githubusercontent.com/49702007/178167564-29983aaa-e0c3-4c56-a95d-77925ae84214.png)
 
 
 ## Behaviours
