@@ -34,8 +34,14 @@ Paquetes nuget que son requerido en esta capa.
 ## Features
 > En esta carpeta se aplicará el patrón de diseño CQRS para manejar los casos de uso, la infraestructura de esta carpeta es la siguiente.
 >> - Carpeta a la que se le va a realizar los casos de usos, esta carpeta contiene dos subcarpetas
->>> - Commands: Implementaciones para escricturas de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
->>> - Queries: Implementaciones para lectura de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
+>>> - **Commands**: Implementaciones para escricturas de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
+>>>> - NameFileCommand: Son las propiedades que se envia a nivel del request la creación de los casos de uso (lógica del producto)
+>>>> - NameFileCommandHandler: Lógica del producto
+>>>> - NameFileCommandValidator: Son las validaciones de cada una de las propiedades del nameFileCommand a través de FluentValidation
+>>> - **Queries**: Implementaciones para lectura de datos, estas a su vez tendrán carpetas con los nombres de los procedimientos
+>>>> - NameFileCommand: Son las propiedades que se envia a nivel del request la creación de los casos de uso (lógica del producto)
+>>>> - NameFileCommandHandler: Lógica del producto
+>>>> - NameFileMv: Es el model view que retornará el query
 >>
 > ![image](https://user-images.githubusercontent.com/49702007/178167564-29983aaa-e0c3-4c56-a95d-77925ae84214.png)
 
