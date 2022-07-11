@@ -48,6 +48,9 @@ Paquetes nuget que son requerido en esta capa.
 >
 ## Exceptions
 > Esta carpeta tendrá todas las excepciones de negocio que tendrá la librería aplication
+> - **[ValidationException](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/blob/master/EmpServiciosPublicas.Aplication/Exceptions/ValidationException.cs)**: Es una configuración que sirve para cualquier proyecto, su función es obtener los posibles errores que se puedan generar en la lógica del producto.
+>
+> - **[NotFoundException](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/blob/master/EmpServiciosPublicas.Aplication/Exceptions/NotFoundException.cs)**: Es una configuración que sirve para cualquier proyecto, su función es obtener las excepciones de las validaciones que se rompieron en fluentValidation.
 
 ## Models
 > Esta carpeta tendrá todos los modelos que se requeren para esta libreria
