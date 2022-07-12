@@ -6,8 +6,15 @@ Paquetes nuget que son requerido en esta capa.
 - SendGrid
 
 
+## Persistence
+> En esta carpeta implementará _context de entityFrameworkCore y tendrá un archivo para crear data de manera automatica.
+>
+> - **EmpServiciosPublicosDbContext**: Este archivo es el encargado de inicializar y crear las migraciones de entityFrameworkCore
+> - **EmpServiciosPublicosDbContextSeed**: Este archivo es el encargado de configurar data al iniciar la aplicación
 
-
+## Repositories
+> En esta carpeta se implementará todas las lógicas genéricas y personalizadas de las interfaces de **EmpServiciosPublicas.Aplication.Contracts** 
+> **[RepositoryBase](xxx)**: Es una configuración que sirve para cualquier proyecto, en esta se encuentra la lógica de todas las firmas genéricas.
 
 
 
