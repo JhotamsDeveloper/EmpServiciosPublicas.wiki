@@ -18,6 +18,11 @@ Paquetes nuget que son requerido en esta capa.
 > En esta carpeta se implementará todas las lógicas genéricas y personalizadas de las interfaces de **EmpServiciosPublicas.Aplication.Contracts** 
 > - **[RepositoryBase](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/blob/master/EmpServiciosPublicas.Infrastructure/Repositories/RepositoryBase.cs)**: Es una configuración que sirve para cualquier proyecto, en esta se encuentra la lógica de todas las firmas genéricas.
 
+## Email
+> En carpeta encontrará la lógica de la firma EmailService.
+
+## InfrastructureServiceRegistration
+> Este archivo sera el encargado de registrar todos los servicios de los paquetes nuget.
 
 
 
