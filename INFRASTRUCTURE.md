@@ -7,6 +7,8 @@ Paquetes nuget que son requerido en esta capa.
 - Microsoft.Extensions.Configuration
 - SendGrid
 
+![image](https://user-images.githubusercontent.com/49702007/178407562-26b090fd-a6bd-4a19-9bca-6a379370a516.png)
+
 
 ## Persistence
 > En esta carpeta implementará _context de entityFrameworkCore y tendrá un archivo para crear data de manera automatica.
