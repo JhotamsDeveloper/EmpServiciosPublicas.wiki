@@ -3,6 +3,7 @@ Esta capa sera la responsable de la implementación del ORM que en este caso es 
 Paquetes nuget que son requerido en esta capa.
 - EntityFrameworkCore
 - Microsoft.Extensions.Logging.Abstractions
+- Microsoft.Extensions.Configuration
 - SendGrid
 
 
