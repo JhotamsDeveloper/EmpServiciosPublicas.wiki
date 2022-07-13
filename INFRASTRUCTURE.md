@@ -5,7 +5,6 @@ Paquetes nuget que son requerido en esta capa.
 - Microsoft.Extensions.Logging.Abstractions
 - Microsoft.EntityFrameworkCore.SqlServer
 - Microsoft.Extensions.Configuration
-- Microsoft.EntityFrameworkCore.Tools
 - SendGrid
 
 ![image](https://user-images.githubusercontent.com/49702007/178407562-26b090fd-a6bd-4a19-9bca-6a379370a516.png)
@@ -27,8 +26,14 @@ Paquetes nuget que son requerido en esta capa.
 ## InfrastructureServiceRegistration
 > Este archivo sera el encargado de registrar todos los servicios de los paquetes nuget.
 
-
 # Migraciones
+Para ejecutar migraciones en el proyecto debes primero seleccionar la api como proyecto de inicio y package manager console debes de seleccionar el proyecto de infrastructure como se muestra a continuación
+
+![image](https://user-images.githubusercontent.com/49702007/178652620-8111cc8a-187b-4d3d-be50-3b2e07f26984.png)
+
+## Comando a ejecutar
+- Add Migration [V0-0-1]: Este código inicializa la migración, [V0-0-1] es el nombre de la migración.
+
 
 _En esta capa se implementará el ORM que en este caso es EntityFrameworkCore, en caso de que se desea cambiar de ORM solo esta capa se vera afectada._
 
