@@ -5,6 +5,7 @@ Paquetes nuget que son requerido en esta capa.
 - Microsoft.Extensions.Logging.Abstractions
 - Microsoft.EntityFrameworkCore.SqlServer
 - Microsoft.Extensions.Configuration
+- Microsoft.EntityFrameworkCore.Tools
 - SendGrid
 
 ![image](https://user-images.githubusercontent.com/49702007/178407562-26b090fd-a6bd-4a19-9bca-6a379370a516.png)
