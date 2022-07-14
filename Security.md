@@ -7,7 +7,7 @@ Paquetes nuget que son requerido en esta capa.
 
 MediatR.Extensions.Microsoft.DependencyInjection
 
-Para esto crearemos varias carpetas llamada Identity en la capa de aplication.
+## Aplication
 
 ![image](https://user-images.githubusercontent.com/49702007/178895670-0620f53c-05d2-46db-93a0-0e2b3a52f313.png)
 
