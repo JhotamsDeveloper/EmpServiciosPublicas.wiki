@@ -1,4 +1,4 @@
-## Configuración de la capa DOMAIN
+## Configuración de la capa domain
 ![image](https://user-images.githubusercontent.com/49702007/178132468-35f2f88d-663e-42cf-a3dd-11e7fef185b9.png)
 
 - Carpeta cammon
