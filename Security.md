@@ -23,3 +23,5 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 > - Microsoft.EntityFrameworkCore.Tools
 >
 > Con el proyecto creado referenciamos la capa de aplication para implementar la lógica de las interfaces de identity
+> 
+> ![image](https://user-images.githubusercontent.com/49702007/178902230-04c74f52-87fa-47cf-b8ef-b7c9894c9347.png)
