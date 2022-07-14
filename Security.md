@@ -21,3 +21,5 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 > - System.IdentityModel.Tokens.Jwt
 > - Microsoft.EntityFrameworkCore.SqlServer
 > - Microsoft.EntityFrameworkCore.Tools
+>
+> Con el proyecto creado referenciamos la capa de aplication para implementar la lógica de las interfaces de identity
