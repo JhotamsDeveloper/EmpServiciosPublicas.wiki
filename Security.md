@@ -7,6 +7,7 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 > Creación de modelos y interfaces requeridas para la seguridad de la plataforma
 >
 > ![image](https://user-images.githubusercontent.com/49702007/178895670-0620f53c-05d2-46db-93a0-0e2b3a52f313.png)
+>
 > Estas clases son genéricas y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](xxxxx)
 
 ## Infraestructure
