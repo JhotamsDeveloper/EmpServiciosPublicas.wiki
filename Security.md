@@ -11,6 +11,9 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 >> - CustomeClaimTypes: Este es una clase estatica para crear constantes que se utilizarán como key en un diccionario para crear los claims
 >> - Contracts (Identity): En esta carpeta se crearán todos las interfaces necesaria para el proyecto identity, estas clases es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/blob/master/EmpServiciosPublicas.Aplication/Contracts/Identity/IAuthServices.cs)
 >> - Models (Identity): En esta carpeta se crearán todos los modelos necesaria para el proyecto identity, estas clases es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/tree/master/EmpServiciosPublicas.Aplication/Models)
+>
+> _La propiedad Key del modelo JwtSettings es importante guardarla en un lugar seguro_
+
 
 ## Infraestructure
 >Se crear un nuevo proyecto de libreria llamado **EmpServiciosPublicas.Infrastructure.Identity**
