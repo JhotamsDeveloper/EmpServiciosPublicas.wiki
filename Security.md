@@ -38,6 +38,10 @@ Para ejecutar migraciones en el proyecto debes primero seleccionar la api como p
 
 ![image](https://user-images.githubusercontent.com/49702007/179165878-0557f0ea-529c-430c-99bc-856013332e28.png)
 
+Una vez tengas el proyecto listo, ejecuta la siguiente linea de comonado en el package manager console
 
+`add-migration GenerateTables -context EmpServiciosPublicasIdentityDbContext`
+
+_**NOTA**: Ajusta el -context de acuerdo al nombre que tiene tu dbContex_
 
 Esta capa identity es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/tree/master/EmpServiciosPublicas.Infrastructure.Identity)
