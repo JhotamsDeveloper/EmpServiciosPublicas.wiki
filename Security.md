@@ -34,6 +34,8 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 ## Migración
 Para crear la migración de las clases a la base de datos es importante tener una base de datos con el mismo nombre de la cadena de conexión que hemos establecido en el appsettings, en mi caso es IdentityEmpServiciosPublicosS1
 
+![image](https://user-images.githubusercontent.com/49702007/179165878-0557f0ea-529c-430c-99bc-856013332e28.png)
+
 
 
 Esta capa identity es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/tree/master/EmpServiciosPublicas.Infrastructure.Identity)
