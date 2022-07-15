@@ -6,9 +6,11 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 ## Aplication
 > Creación de modelos y interfaces requeridas para la seguridad de la plataforma
 >
-> ![image](https://user-images.githubusercontent.com/49702007/178895670-0620f53c-05d2-46db-93a0-0e2b3a52f313.png)
+> ![image](https://user-images.githubusercontent.com/49702007/179158267-84b4544e-a167-431a-992c-50726bef0eb8.png)
 >
-> Estas clases son genéricas y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](xxxxx)
+>> - CustomeClaimTypes: Este es una clase estatica para crear constantes que se utilizarán como key en un diccionario para crear los claims
+>> - Contracts (Identity): En esta carpeta se crearán todos las interfaces necesaria para el proyecto identity, estas clases es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/blob/master/EmpServiciosPublicas.Aplication/Contracts/Identity/IAuthServices.cs)
+>> - Models (Identity): En esta carpeta se crearán todos los modelos necesaria para el proyecto identity, estas clases es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/tree/master/EmpServiciosPublicas.Aplication/Models)
 
 ## Infraestructure
 >Se crear un nuevo proyecto de libreria llamado **EmpServiciosPublicas.Infrastructure.Identity**
