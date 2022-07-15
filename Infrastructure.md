@@ -27,7 +27,7 @@ Paquetes nuget que son requerido en esta capa.
 > Este archivo sera el encargado de registrar todos los servicios de los paquetes nuget.
 
 # Migraciones
-Para ejecutar migraciones en el proyecto debes primero seleccionar la api como proyecto de inicio y package manager console debes de seleccionar el proyecto de infrastructure como se muestra a continuación
+Para ejecutar migraciones en el proyecto debes primero seleccionar la api como proyecto de inicio y en el package manager console debes de seleccionar el proyecto de infrastructure como se muestra a continuación
 
 ![image](https://user-images.githubusercontent.com/49702007/178652620-8111cc8a-187b-4d3d-be50-3b2e07f26984.png)
 
