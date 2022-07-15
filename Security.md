@@ -40,7 +40,8 @@ Para ejecutar migraciones en el proyecto debes primero seleccionar la api como p
 
 Una vez tengas el proyecto listo, ejecuta la siguiente linea de comonado en el package manager console
 
-`add-migration GenerateTables -context EmpServiciosPublicasIdentityDbContext`
+- `add-migration GenerateTables -context EmpServiciosPublicasIdentityDbContext`: Para generar el scripts que se ejecutará en la base de datos
+- `Update-Database -context EmpServiciosPublicasIdentityDbContext`: Para ejecutar y crear las tablas en la base de datos
 
 _**NOTA**: Ajusta el -context de acuerdo al nombre que tiene tu dbContex_
 
