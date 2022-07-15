@@ -9,3 +9,10 @@ Paquetes nuget que son requerido en esta capa.
 A lo largo de este proyecto hemos registrado los servicios en su propia capa pero es necesario registrar esos servicios en el program.cs del api de la siguiente manera.
 
 ![image](https://user-images.githubusercontent.com/49702007/178407982-eaeb5944-b03d-40e4-a242-b881d06fef51.png)
+
+Si desea agregar el proyecto de seguridad debes de registrar sus servicios y decirle a la web api que va a utilizar el authentication
+![image](https://user-images.githubusercontent.com/49702007/179162919-6f21e824-a440-4274-a4b1-d9f0442e8f0e.png)
+
+## Configuración de los CORS
+Los cors con una políticas que se debe de agregar a los proyectos a las api's .net para que sean consumidas con frameword de javascripts
+![image](https://user-images.githubusercontent.com/49702007/179163899-395961bc-fc61-4e25-9374-661125e607c1.png)
