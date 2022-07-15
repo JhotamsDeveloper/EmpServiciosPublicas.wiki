@@ -34,6 +34,8 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 ## Migración
 Para crear la migración de las clases a la base de datos es importante tener una base de datos con el mismo nombre de la cadena de conexión que hemos establecido en el appsettings, en mi caso es IdentityEmpServiciosPublicosS1
 
+Para ejecutar migraciones en el proyecto debes primero seleccionar la api como proyecto de inicio y en el package manager console debes de seleccionar el proyecto de seguridad como se muestra a continuación
+
 ![image](https://user-images.githubusercontent.com/49702007/179165878-0557f0ea-529c-430c-99bc-856013332e28.png)
 
 
