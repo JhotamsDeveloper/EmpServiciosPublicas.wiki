@@ -51,7 +51,33 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 >
 > - `add-migration GenerateTables -context EmpServiciosPublicasIdentityDbContext`: Para generar el scripts que se ejecutará en la base de datos
 > - `Update-Database -context EmpServiciosPublicasIdentityDbContext`: Para ejecutar y crear las tablas en la base de datos
-
+>
 > _**NOTA**: Ajusta el -context de acuerdo al nombre que tiene tu dbContex_
+>
+> ## Models
+>
+> En esta carpeta se creará los modelos que podemos agregarle al EntityFrameworkCore
+>
+> ## Services
+>
+> En esta carpeta se creará la lógica de las firmas de las interfaces que se encuentra en al capa de aplication
+>
+> ## EmpServiciosPublicasIdentityDbContext
+>
+> En este archivo es el contex de EntityFrameworkCore
+>
+> ## IdentityServiceRegistration
+>
+> En este archivo es donde se registran todos los servicios de los paquetes nuget que se instalaron en este proyecto
+
+
+
+
+
+
+
+
+
+
 
 Esta capa identity es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/tree/master/EmpServiciosPublicas.Infrastructure.Identity)
