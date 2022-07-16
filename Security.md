@@ -16,7 +16,7 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 
 
 ## Infraestructure
->Se crear un nuevo proyecto de libreria llamado **EmpServiciosPublicas.Infrastructure.Identity**
+>Se crea un nuevo proyecto de libreria llamado **EmpServiciosPublicas.Infrastructure.Identity**
 >
 > Paquetes nuget que son requerido en esta capa.
 > - Microsoft.AspNetCore.Authentication.JwtBearer
