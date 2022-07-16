@@ -51,6 +51,9 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 >
 > - `add-migration GenerateTables -context EmpServiciosPublicasIdentityDbContext`: Para generar el scripts que se ejecutará en la base de datos
 > - `Update-Database -context EmpServiciosPublicasIdentityDbContext`: Para ejecutar y crear las tablas en la base de datos
+> En muchas ocasiones es necesario crear un script en donde se genere la actualización de otras bases de datos como pre-producción y producción, el siguiente scripts te facilita esta operabilidad.
+>
+> - `Script-Migration -From [V0-0-1] -To [V0-0-2] -context EmpServiciosPublicasIdentityDbContext`: Donde [V0-0-1] es 20220713045747_V0-0-1 (se omite los números y el guión bajo), es recomendable tener más de una migración.
 >
 > _**NOTA**: Ajusta el -context de acuerdo al nombre que tiene tu dbContex_
 >
