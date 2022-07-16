@@ -30,19 +30,28 @@ Esta capa sera la responsable de la seguridad de la plataforma la cual tendrá l
 > Con el proyecto creado referenciamos la capa de aplication para implementar la lógica de las interfaces de identity
 > 
 > ![image](https://user-images.githubusercontent.com/49702007/178902230-04c74f52-87fa-47cf-b8ef-b7c9894c9347.png)
+>
+> ## Carpetas del proyecto
+>
+> ![image](https://user-images.githubusercontent.com/49702007/179342142-4708af44-89dc-4ae8-8e98-6fcc250fea28.png)
+>
+> ### Configuración
+> En esta carpeta se creará toda aquella data base que requiere la aplicación para inicializar que desde lógica podemos dar aprovechando los modelos de identity
+>
+>
+> ### Migración
+>Para crear la migración de las clases a la base de datos es importante tener una base de datos con el mismo nombre de la cadena de conexión que hemos establecido en el appsettings, en mi caso es IdentityEmpServiciosPublicosS1
+>
+>
+>Para ejecutar migraciones en el proyecto debes primero seleccionar la api como proyecto de inicio y en el package manager console debes de seleccionar el proyecto de seguridad como se muestra a continuación
+>
+>![image](https://user-images.githubusercontent.com/49702007/179165878-0557f0ea-529c-430c-99bc-856013332e28.png)
+>
+>Una vez tengas el proyecto listo, ejecuta la siguiente linea de comonado en el package manager console
+>
+> - `add-migration GenerateTables -context EmpServiciosPublicasIdentityDbContext`: Para generar el scripts que se ejecutará en la base de datos
+> - `Update-Database -context EmpServiciosPublicasIdentityDbContext`: Para ejecutar y crear las tablas en la base de datos
 
-## Migración
-Para crear la migración de las clases a la base de datos es importante tener una base de datos con el mismo nombre de la cadena de conexión que hemos establecido en el appsettings, en mi caso es IdentityEmpServiciosPublicosS1
-
-Para ejecutar migraciones en el proyecto debes primero seleccionar la api como proyecto de inicio y en el package manager console debes de seleccionar el proyecto de seguridad como se muestra a continuación
-
-![image](https://user-images.githubusercontent.com/49702007/179165878-0557f0ea-529c-430c-99bc-856013332e28.png)
-
-Una vez tengas el proyecto listo, ejecuta la siguiente linea de comonado en el package manager console
-
-- `add-migration GenerateTables -context EmpServiciosPublicasIdentityDbContext`: Para generar el scripts que se ejecutará en la base de datos
-- `Update-Database -context EmpServiciosPublicasIdentityDbContext`: Para ejecutar y crear las tablas en la base de datos
-
-_**NOTA**: Ajusta el -context de acuerdo al nombre que tiene tu dbContex_
+> _**NOTA**: Ajusta el -context de acuerdo al nombre que tiene tu dbContex_
 
 Esta capa identity es genérica y se pueden utilizar en cualquier proyecto, acceder a ellas desde [aqui](https://github.com/JhotamsDeveloper/EmpServiciosPublicas/tree/master/EmpServiciosPublicas.Infrastructure.Identity)
