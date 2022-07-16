@@ -18,3 +18,13 @@ Si desea agregar el proyecto de seguridad debes de registrar sus servicios y dec
 Los cors con una políticas que se debe de agregar a los proyectos a las api's .net para que sean consumidas con frameword de javascripts
 
 ![image](https://user-images.githubusercontent.com/49702007/179163899-395961bc-fc61-4e25-9374-661125e607c1.png)
+
+## Authorization
+En los controller puedes darle roles de autorizaciones de acuerdo a los roles que hayas implementado en la capa de seguridad, los roles de ponen de la siguiente forma.
+```
+   [HttpGet("{typePqrsd}", Name = "GetByType")]
+   [Authorize(Roles = "Administrator")]
+   [ProducesResponseType(typeof(IEnumerable<PqrsdMv>), (int)HttpStatusCode.OK)]
+   public async Task<ActionResult<IEnumerable<PqrsdMv>>> GetPqrsdByTypePqrsd(string typePqrsd)
+```
+A este endpoind llamado **GetByType** lo estamos restringiendo a que solo los administradores pueder ejecutar el servicio
