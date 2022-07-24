@@ -7,6 +7,7 @@ Paquetes nuget que son requerido en esta capa.
 - AutoMapper
 - AutoMapper.Extensions.Microsoft.DependencyInjection
 - Microsoft.Extensions.Logging.Abstractions
+- Microsoft.AspNetCore.Http
 
 ![image](https://user-images.githubusercontent.com/49702007/178186934-0f0dc777-76ce-4e5d-b8e8-7cc946d90565.png)
 
