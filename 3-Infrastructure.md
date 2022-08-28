@@ -33,8 +33,8 @@ Paquetes nuget que son requerido en esta capa.
 >![image](https://user-images.githubusercontent.com/49702007/178652620-8111cc8a-187b-4d3d-be50-3b2e07f26984.png)
 >
 > ## Comando a ejecutar
-> - Add-Migration [V0-0-1]: Este scripts inicializa la migración, [V0-0-1] es el nombre de la migración.
-> - Update-Database: Este scripts actualiza la base de datos de acuerdo con el scritps generado en el init
+> - add-migration -contex EmpServiciosPublicosDbContext: Este scripts inicializa la migración.
+> - update-database -context EmpServiciosPublicosDbContext: Este scripts actualiza la base de datos de acuerdo con el scritps generado en el init
 >
 > En muchas ocasiones es necesario crear un script en donde se genere la actualización de otras bases de datos como pre-producción y producción, el siguiente scripts te facilita esta operabilidad.
 > - Script-Migration -From [V0-0-1] -To [V0-0-2]: Donde [V0-0-1] es 20220713045747_V0-0-1 (se omite los números y el guión bajo), es recomendable tener más de una migración.
