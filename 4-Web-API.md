@@ -28,3 +28,7 @@ En los controller puedes darle roles de autorizaciones de acuerdo a los roles qu
    public async Task<ActionResult<IEnumerable<PqrsdMv>>> GetPqrsdByTypePqrsd(string typePqrsd)
 ```
 A este endpoind llamado **GetByType** lo estamos restringiendo a que solo los administradores pueder ejecutar el servicio
+
+## Soportar archivos en storage
+Para esta aplicación es necesario guardar archivos .pdf y archivos con extension de imagenes, por ende se debe de habilitar UseStaticFiles en el program.cs
+![image](https://user-images.githubusercontent.com/49702007/187372902-d6d91109-aeef-45dd-910e-57c7076ea05d.png)
