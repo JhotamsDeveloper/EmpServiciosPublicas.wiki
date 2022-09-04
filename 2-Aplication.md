@@ -9,6 +9,7 @@ Paquetes nuget que son requerido en esta capa.
 - Microsoft.Extensions.Logging.Abstractions
 - Microsoft.AspNetCore.Http
 - Microsoft.Extensions.Configuration.Abstractions
+- Microsoft.Extensions.Options.ConfigurationExtensions
 
 ![image](https://user-images.githubusercontent.com/49702007/178186934-0f0dc777-76ce-4e5d-b8e8-7cc946d90565.png)
 
