@@ -440,3 +440,17 @@ A este nivel se debe de configurar el siguiente archivo genérico y actualizar e
 >        }
 >    }
 >````
+
+# Configuraciones a nivel de postController
+Se debe de agregar el siguiente el endpoint
+>````
+>        [HttpGet("Pagination", Name = "Pagination of posts")]
+>
+>        [ProducesResponseType((int)HttpStatusCode.OK)]
+>        public async Task<ActionResult<PaginationResponse<PostVm>>> Pagination([FromQuery] PaginationPostQuery query)
+>        {
+>            var result = await _mediator.Send(query);
+>            return Ok(result);
+>        }
+>
+>````
