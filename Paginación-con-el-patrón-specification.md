@@ -87,3 +87,88 @@ A este nivel se debe de configurar los siguientes archivos genéricos en el dire
 >
 >    }
 >````
+
+# Configuración de paginación a nivel de entidad
+Para esta documentación vamos a tomar de ejemplo la entidad de POST
+
+![image](https://user-images.githubusercontent.com/49702007/200198278-5f9c316e-ac45-4a3c-bb25-6a1131322c80.png)
+
+### PostForCountingSpecification
+>````
+>    public class PostForCountingSpecification : BaseSpecification<Post>
+>    {
+>        public PostForCountingSpecification(PostPaginationSettingsParams settingsParams)
+>            : base(
+>                    x => string.IsNullOrEmpty(settingsParams.Search) ||
+>                    x.Title!.Contains(settingsParams.Search)
+>                  )
+>        {
+>
+>        }
+>    }
+>
+>````
+
+### PostPaginationSettingsParams
+>````
+>    public class PostPaginationSettingsParams : SpecificationParams
+>    {
+>    }
+>````
+
+### PostSpecification
+>````
+> public class PostSpecification : BaseSpecification<Post>
+>    {
+>        public PostSpecification(PostPaginationSettingsParams settingsParams) :
+>            base(
+>                    x => string.IsNullOrEmpty(settingsParams.Search) ||
+>                    x.Title!.Contains(settingsParams.Search)
+>                )
+>        {
+>            ApplyPaging(settingsParams.PageSize * (settingsParams.PageIndex - 1), settingsParams.PageSize);
+>
+>            if (!string.IsNullOrEmpty(settingsParams.Sort))
+>            {
+>                switch (settingsParams.Sort)
+>                {
+>                    case "titleAsc":
+>                        AddOrderBy(x => x.Title!);
+>                        break;
+>
+>                    case "titleDesc":
+>                        AddOrderByDesc(x => x.Title!);
+>                        break;
+>
+>                    case "categoryIdAsc":
+>                        AddOrderBy(x => x.CategoryId);
+>                        break;
+>
+>                    case "categoryIdDesc":
+>                        AddOrderByDesc(x => x.CategoryId!);
+>                        break;
+>
+>                    default:
+>                        AddOrderBy(x => x.Title!);
+>                        break;
+>                }
+>            }
+>        }
+>    }
+>````
+
+# Configuraciones a nivel de features
+
+![image](https://user-images.githubusercontent.com/49702007/200198752-e38eb24f-8558-4431-9d6c-03977a29f5f7.png)
+
+### PostVm
+>````
+>    public class PostVm
+>    {
+>        public Guid? Id { get; set; }
+>        public string? Title { get; set; } 
+>        public string? Descrption { get; set; }
+>        public Guid? CategoryId { get; set; }
+>        public ICollection<Storage>? Storages { get; set; }
+>    }
+>````
